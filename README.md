@@ -4,10 +4,17 @@ Which drug categories sell the most, and when? A personal project on public data
 
 **Data:** [Pharma Sales Data](https://www.kaggle.com/datasets/milanzdravkovic/pharma-sales-data) by Milan Zdravkovic. One pharmacy, January 2014 to October 2019, 8 drug categories.
 
+## Dashboard
+![Dashboard overview](overview.png)
+
+3 pages in Power BI: Overview, Categories and Trends.
+[View as PDF](pharma-dashboard.pdf) or download the [Power BI file](pharma-dashboard.pbix).
+
 ## What I did
 - Checked the pre-cleaned data, converted the date column and reshaped it with pandas
 - Loaded it into a PostgreSQL star schema (`schema.sql`)
 - Answered 5 questions in SQL (`analysis.sql`)
+- Built the Power BI report with DAX measures, slicers and page navigation
 
 ## Findings
 - **Top category:** N02BE is by far the biggest, about half of all sales.
@@ -17,4 +24,4 @@ Which drug categories sell the most, and when? A personal project on public data
 - **Monthly growth:** the biggest jumps were N05C in March 2018 (+250%, from 12 to 42), R03 in September 2014 (+211%, from 37 to 115) and R06 in March 2017 (+163%, from 38 to 100). N05C sells so little that small changes look huge.
 
 ## Next
-Power BI dashboard, sales forecast, API with Docker.
+Sales forecast, then an API with Docker.
