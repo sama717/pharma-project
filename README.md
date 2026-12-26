@@ -23,5 +23,16 @@ Which drug categories sell the most, and when? A personal project on public data
 - **Top 3 each year:** N02BE and N05B are always first and second. Third place was N02BA in 2014, M01AB in 2015 and R03 from 2016 on.
 - **Monthly growth:** the biggest jumps were N05C in March 2018 (+250%, from 12 to 42), R03 in September 2014 (+211%, from 37 to 115) and R06 in March 2017 (+163%, from 38 to 100). N05C sells so little that small changes look huge.
 
+## Forecast
+Can a model predict monthly sales better than copying the same month last year?
+
+- Built monthly totals from the daily file, because the monthly file shows January 2017 as almost empty
+- Held out the last 12 months (October 2018 to September 2019) as a test
+- Compared "same month last year" with Holt-Winters (no trend, multiplicative season)
+
+**Result:** Holt-Winters did better on 5 categories (M01AE, N02BA, N05C, R03, R06), tied on M01AB, and lost on N02BE and N05B. The 12-month forecast uses the winner for each category (`data/forecast.csv`).
+
+**Limit:** the settings and winners were picked using the same 12 test months, so real errors will probably be a bit higher.
+
 ## Next
-Sales forecast, then an API with Docker.
+API with FastAPI and Docker.
