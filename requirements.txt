@@ -1,5 +1,6 @@
 appnope==1.0.0
 asttokens==3.0.2
+bcrypt==5.1.0
 comm==0.2.3
 debugpy==1.8.23
 executing==2.3.0
@@ -29,6 +30,7 @@ ptyprocess==0.7.0
 pure_eval==0.2.4
 Pygments==2.21.0
 python-dateutil==4.0.0
+python-dotenv==1.2.5
 pyzmq==27.3.0
 scipy==1.18.1
 SQLAlchemy==2.1.10
