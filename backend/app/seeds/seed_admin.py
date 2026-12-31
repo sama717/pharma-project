@@ -3,10 +3,10 @@ import os
 import bcrypt
 from sqlalchemy.orm import Session
 
-from db import engine
-from models import User
+from app.db import engine
+from app.models import User
 
-from enums import Role
+from app.enums import Role
 
 name = os.environ["ADMIN_NAME"]
 email = os.environ["ADMIN_EMAIL"].lower()

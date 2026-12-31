@@ -1,8 +1,8 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from db import engine
-from models import Category, Forecast
+from app.db import engine
+from app.models import Category, Forecast
 
 import pandas as pd
 

@@ -2,8 +2,8 @@ import pandas as pd
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from db import engine
-from models import Category, Stock
+from app.db import engine
+from app.models import Category, Stock
 
 STOCK = {
     "M01AB": 100,
